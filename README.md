@@ -87,6 +87,11 @@ daily production since November 2026 (five assistant accounts, four model
 terminals). This lite version keeps the routing/ledger/presence core and
 drops account-specific wake-up machinery.
 
+## Roadmap
+
+See [ROADMAP.md](ROADMAP.md). A runnable two-agent hand-off demo is in
+[examples/two_agents.py](examples/two_agents.py).
+
 ## License
 
 MIT
